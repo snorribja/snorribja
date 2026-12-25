@@ -1,17 +1,17 @@
 {
   "username": "snorribja",
-  "generated_at": "2026-12-24T14:01:18Z",
+  "generated_at": "2026-12-25T13:59:00Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
-  "total_contributions": 212,
-  "active_days": 159,
+  "total_contributions": 213,
+  "active_days": 160,
   "avg_per_active_day": 1.3,
   "current_streak": {
-    "length": 9,
+    "length": 10,
     "start": "2026-12-15",
-    "end": "2026-12-23"
+    "end": "2026-12-24"
   },
   "longest_streak": {
     "length": 138,
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 25
+      "total": 26
     }
   ],
   "days": [
@@ -1551,6 +1551,10 @@
     },
     {
       "date": "2026-12-24",
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
       "count": 0
     }
   ]
